@@ -1,6 +1,6 @@
 # Iconova public support site
 
-Public privacy policy and support pages for [Iconova — Icon & Logo Studio](https://github.com/magare/extaroid/tree/main/packages/extension-icon-editor).
+Public privacy policy and support pages for Iconova — Icon & Logo Studio.
 
 - [Privacy policy](https://magare.github.io/iconova/privacy-policy/)
 - [Support](https://magare.github.io/iconova/support/)
